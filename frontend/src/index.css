@@ -1,0 +1,175 @@
+/* General Styles */
+body {
+  font-family: sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+/* Navigation */
+.app-nav {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.nav-btn {
+  margin-right: 10px;
+}
+
+.nav-btn-active {
+  background-color: #0056b3;
+}
+
+/* Balance */
+.balance-display {
+  background: #e7f3ef;
+  padding: 10px 15px;
+  border-radius: 5px;
+  border: 1px solid #2e7d32;
+  color: #1b5e20;
+}
+
+.seller-selector {
+  margin-top: 5px;
+  font-size: 0.9rem;
+}
+
+.seller-selector select {
+  padding: 4px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+/* Forms */
+.campaign-form {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 5px;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.form-group input, 
+.form-group select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.form-group-row {
+  display: flex;
+  gap: 10px;
+}
+
+.form-group-row .form-group {
+  flex: 1;
+}
+
+.form-error {
+  color: white;
+  background: #dc3545;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+
+.btn-primary {
+  margin-right: 10px;
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+}
+
+.btn-secondary:hover {
+  background-color: #5a6268;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+button.btn-delete {
+  background-color: #dc3545;
+}
+
+button.btn-delete:hover {
+  background-color: #c82333;
+}
+
+button.btn-edit {
+  margin-right: 5px;
+  background-color: #ffc107;
+  color: #000;
+}
+
+button.btn-edit:hover {
+  background-color: #e0a800;
+}
+
+/* Tables */
+.campaign-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.campaign-table th, 
+.campaign-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.campaign-table th {
+  background-color: #f4f4f4;
+}
+
+.product-info {
+  color: #666;
+  font-size: 0.85rem;
+}
+
+.status-on { color: green; font-weight: bold; }
+.status-off { color: red; font-weight: bold; }
